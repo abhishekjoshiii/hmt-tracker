@@ -40,7 +40,7 @@
    "url": "https://www.hmtwatches.in/product-194-hmt-stellar-dasl-01-white",
    "price": "10999",
    "inStock": true,
-   "checked": "2026-12-24T13:49:54.870Z"
+   "checked": "2026-12-24T13:56:49.374Z"
   },
   "196": {
    "name": "HMT Stellar DASL 01 Blue",
@@ -112,159 +112,208 @@
    "inStock": false,
    "checked": "2026-12-24T13:49:54.884Z"
   },
+  "401": {
+   "name": "HMT Stellar DASS 09 Green",
+   "url": "https://www.hmtwatches.in/product-401-hmt-stellar-dass-09-green",
+   "price": "11399",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "402": {
+   "name": "HMT Stellar DASS 09 Black",
+   "url": "https://www.hmtwatches.in/product-402-hmt-stellar-dass-09-black",
+   "price": "11399",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "405": {
+   "name": "HMT Stellar DASS 06 Screw White",
+   "url": "https://www.hmtwatches.in/product-405-hmt-stellar-dass-06-screw-white",
+   "price": "11399",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "406": {
+   "name": "HMT Stellar DASS 06 Screw Maroon",
+   "url": "https://www.hmtwatches.in/product-406-hmt-stellar-dass-06-screw-maroon",
+   "price": "11399",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "407": {
+   "name": "HMT Stellar DASS 06 Screw Blue",
+   "url": "https://www.hmtwatches.in/product-407-hmt-stellar-dass-06-screw-blue",
+   "price": "11399",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
   "522": {
    "name": "HMT Stellar DASL 07 Green",
    "url": "https://www.hmtwatches.in/product-522-hmt-stellar-dasl-07-green",
    "price": "11299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "523": {
    "name": "HMT Stellar DASL 07 Silver",
    "url": "https://www.hmtwatches.in/product-523-hmt-stellar-dasl-07-silver",
    "price": "11299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "536": {
+   "name": "HMT Stellar DASS 10 M Blue",
+   "url": "https://www.hmtwatches.in/product-536-hmt-stellar-dass-10-m-blue",
+   "price": "11499",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "554": {
    "name": "HMT UTSAV BLN 03 RGRG ROSE GOLD",
    "url": "https://www.hmtwatches.in/product-554-hmt-utsav-bln-03-rgrg-rose-gold",
    "price": "2599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "612": {
    "name": "HMT GALAXY VG1L11 YELLOW",
    "url": "https://www.hmtwatches.in/product-612-hmt-galaxy-vg1l11-yellow",
    "price": "1799",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "614": {
    "name": "HMT GALAXY VG3L22 YELLOW",
    "url": "https://www.hmtwatches.in/product-614-hmt-galaxy-vg3l22-yellow",
    "price": "2899",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "659": {
    "name": "HMT ELEGANCE EGGL 53 YELLOW",
    "url": "https://www.hmtwatches.in/product-659-hmt-elegance-eggl-53-yellow",
    "price": "3999",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
+  },
+  "671": {
+   "name": "HMT NASS 11 White",
+   "url": "https://www.hmtwatches.in/product-671-hmt-nass-11-white",
+   "price": "9099",
+   "inStock": false,
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "749": {
    "name": "HMT PACE ULGL 102 WHITE",
    "url": "https://www.hmtwatches.in/product-749-hmt-pace-ulgl-102-white",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "750": {
    "name": "HMT PACE ULGL 102 YELLOW",
    "url": "https://www.hmtwatches.in/product-750-hmt-pace-ulgl-102-yellow",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "751": {
    "name": "HMT PACE ULGL 102 MAROON",
    "url": "https://www.hmtwatches.in/product-751-hmt-pace-ulgl-102-maroon",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "907": {
    "name": "HMT Kedar Premium GP Yellow(2)",
    "url": "https://www.hmtwatches.in/product-907-hmt-kedar-premium-gp-yellow2",
    "price": "9299",
    "inStock": true,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "908": {
    "name": "HMT Kedar Premium GP White(2)",
    "url": "https://www.hmtwatches.in/product-908-hmt-kedar-premium-gp-white2",
    "price": "9299",
    "inStock": true,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "965": {
    "name": "HMT Kohinoor Automatic Light Blue Sunray",
    "url": "https://www.hmtwatches.in/product-965-hmt-kohinoor-automatic-light-blue-sunray",
    "price": "11199",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "992": {
    "name": "HMT Himalaya Quartz Silver IPS",
    "url": "https://www.hmtwatches.in/product-992-hmt-himalaya-quartz-silver-ips",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1022": {
    "name": "HMT PACE ULGL 102 BLUE",
    "url": "https://www.hmtwatches.in/product-1022-hmt-pace-ulgl-102-blue",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1049": {
    "name": "HMT Himalaya Quartz Blue IPS",
    "url": "https://www.hmtwatches.in/product-1049-hmt-himalaya-quartz-blue-ips",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1050": {
    "name": "HMT Himalaya Quartz Green IPS",
    "url": "https://www.hmtwatches.in/product-1050-hmt-himalaya-quartz-green-ips",
    "price": "2699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1103": {
    "name": "HMT Kohinoor Quartz B1 Grey",
    "url": "https://www.hmtwatches.in/product-1103-hmt-kohinoor-quartz-b1-grey",
    "price": "2899",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1112": {
    "name": "HMT Kohinoor Quartz B1 Pink Sunray",
    "url": "https://www.hmtwatches.in/product-1112-hmt-kohinoor-quartz-b1-pink-sunray",
    "price": "2899",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1135": {
    "name": "HMT Stellar DASL 01 Blue",
    "url": "https://www.hmtwatches.in/product-1135-hmt-stellar-dasl-01-blue",
    "price": "10999",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1171": {
    "name": "HMT Kohinoor Quartz B1 Dark Blue Sunray",
    "url": "https://www.hmtwatches.in/product-1171-hmt-kohinoor-quartz-b1-dark-blue-sunray",
    "price": "2899",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1177": {
    "name": "HMT Women's Gandaberunda JLSL 01 (Black)",
    "url": "https://www.hmtwatches.in/product-1177-hmt-womens-gandaberunda-jlsl-01-black",
    "price": "2399",
    "inStock": true,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1178": {
    "name": "HMT Men's Gandaberunda JGSL 01",
    "url": "https://www.hmtwatches.in/product-1178-hmt-mens-gandaberunda-jgsl-01",
    "price": "2499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1179": {
    "name": "HMT Women's Gandaberunda JLSS 01",
@@ -285,14 +334,14 @@
    "url": "https://www.hmtwatches.in/product-1205-hmt-sangam-mgss-06-white",
    "price": "3299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1206": {
    "name": "HMT Sangam MGSS 06 Turquoise Blue",
    "url": "https://www.hmtwatches.in/product-1206-hmt-sangam-mgss-06-turquoise-blue",
    "price": "3299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1215": {
    "name": "HMT Men's Gandaberunda JGGL 01 (LBS 1)",
@@ -306,203 +355,203 @@
    "url": "https://www.hmtwatches.in/product-1218-hmt-kohinoor-automatic-white",
    "price": "11199",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1231": {
    "name": "HMT STELLAR DASS 06 M GREEN",
    "url": "https://www.hmtwatches.in/product-1231-hmt-stellar-dass-06-m-green",
    "price": "11399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1233": {
    "name": "HMT STELLAR DASS 06 M MAROON",
    "url": "https://www.hmtwatches.in/product-1233-hmt-stellar-dass-06-m-maroon",
    "price": "11399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1234": {
    "name": "HMT WOMENS GANDABERUNDA JLSL 01DBS",
    "url": "https://www.hmtwatches.in/product-1234-hmt-womens-gandaberunda-jlsl-01dbs",
    "price": "2399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1235": {
    "name": "HMT WOMENS GANDABERUNDA JLSL 01 LBS",
    "url": "https://www.hmtwatches.in/product-1235-hmt-womens-gandaberunda-jlsl-01-lbs",
    "price": "2399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1236": {
    "name": "HMT KANNADIGA GENTS JGSL 01",
    "url": "https://www.hmtwatches.in/product-1236-hmt-kannadiga-gents-jgsl-01",
    "price": "3499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1237": {
    "name": "HMT KANNADIGA GENTS JGSS 01",
    "url": "https://www.hmtwatches.in/product-1237-hmt-kannadiga-gents-jgss-01",
    "price": "3599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1238": {
    "name": "HMT KANNADIGA GENTS JGGG 01",
    "url": "https://www.hmtwatches.in/product-1238-hmt-kannadiga-gents-jggg-01",
    "price": "3699",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1239": {
    "name": "HMT KANNADIGA GENTS JGGL 01",
    "url": "https://www.hmtwatches.in/product-1239-hmt-kannadiga-gents-jggl-01",
    "price": "3599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1240": {
    "name": "HMT KANNADIGA LADIES JLSL 01",
    "url": "https://www.hmtwatches.in/product-1240-hmt-kannadiga-ladies-jlsl-01",
    "price": "3399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1241": {
    "name": "HMT KANNADIGA LADIES JLSS 01",
    "url": "https://www.hmtwatches.in/product-1241-hmt-kannadiga-ladies-jlss-01",
    "price": "3499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1242": {
    "name": "HMT KANNADIGA LADIES JLGL 01",
    "url": "https://www.hmtwatches.in/product-1242-hmt-kannadiga-ladies-jlgl-01",
    "price": "3499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1243": {
    "name": "HMT KANNADIGA LADIES JLGG 01 MESH",
    "url": "https://www.hmtwatches.in/product-1243-hmt-kannadiga-ladies-jlgg-01-mesh",
    "price": "3599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1244": {
    "name": "HMT KANNADIGA GENTS JGSS 01",
    "url": "https://www.hmtwatches.in/product-1244-hmt-kannadiga-gents-jgss-01",
    "price": "3599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1245": {
    "name": "HMT KEDAR PREMIUM GP YELLOW1",
    "url": "https://www.hmtwatches.in/product-1245-hmt-kedar-premium-gp-yellow1",
    "price": "9299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1246": {
    "name": "HMT PILOT AUTOMATIC LS BLACK BROWN STRAP",
    "url": "https://www.hmtwatches.in/product-1246-hmt-pilot-automatic-ls-black-brown-strap",
    "price": "18499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1247": {
    "name": "HMT PILOT AUTOMATIC LS BLACK BLACK STRAP",
    "url": "https://www.hmtwatches.in/product-1247-hmt-pilot-automatic-ls-black-black-strap",
    "price": "18499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1248": {
    "name": "HMT WOMENS GANDABERUNDA JLGL 01 LIGHT BROWN STRAP 2",
    "url": "https://www.hmtwatches.in/product-1248-hmt-womens-gandaberunda-jlgl-01-light-brown-strap-2",
    "price": "2499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1249": {
    "name": "HMT MENS GANDABERUNDA JGGL 01 DARK BROWN STRAP",
    "url": "https://www.hmtwatches.in/product-1249-hmt-mens-gandaberunda-jggl-01-dark-brown-strap",
    "price": "2599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1250": {
    "name": "HMT STELLAR DASS 07 GREEN",
    "url": "https://www.hmtwatches.in/product-1250-hmt-stellar-dass-07-green",
    "price": "11399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1251": {
    "name": "HMT STELLAR DASS 07 WHITE",
    "url": "https://www.hmtwatches.in/product-1251-hmt-stellar-dass-07-white",
    "price": "11399",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1252": {
    "name": "HMT MENS GANDABERUNDA JGSL 01 LBS 1",
    "url": "https://www.hmtwatches.in/product-1252-hmt-mens-gandaberunda-jgsl-01-lbs-1",
    "price": "2499",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1253": {
    "name": "HMT MENS GANDABERUNDA JGGL 01 BLACK",
    "url": "https://www.hmtwatches.in/product-1253-hmt-mens-gandaberunda-jggl-01-black",
    "price": "2599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1254": {
    "name": "HMT KANNADIGA LADIES JLGG 01",
    "url": "https://www.hmtwatches.in/product-1254-hmt-kannadiga-ladies-jlgg-01",
    "price": "3599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1257": {
    "name": "HMT KEDAR PREMIUM GP SILVER1",
    "url": "https://www.hmtwatches.in/product-1257-hmt-kedar-premium-gp-silver1",
    "price": "9299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1258": {
    "name": "HMT SANGAM MGSS 06 GREY",
    "url": "https://www.hmtwatches.in/product-1258-hmt-sangam-mgss-06-grey",
    "price": "3299",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1262": {
    "name": "HMT MENS TAREEQ AUTOMATIC SS BLACK",
    "url": "https://www.hmtwatches.in/product-1262-hmt-mens-tareeq-automatic-ss-black",
    "price": "11599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1263": {
    "name": "HMT MENS TAREEQ AUTOMATIC SS TURQUOISE BLUE",
    "url": "https://www.hmtwatches.in/product-1263-hmt-mens-tareeq-automatic-ss-turquoise-blue",
    "price": "11599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   },
   "1264": {
    "name": "HMT MENS TAREEQ AUTOMATIC SS WHITE",
    "url": "https://www.hmtwatches.in/product-1264-hmt-mens-tareeq-automatic-ss-white",
    "price": "11599",
    "inStock": false,
-   "checked": "2026-12-24T13:49:54.884Z"
+   "checked": "2026-12-24T13:56:49.556Z"
   }
  },
  "sitemap": [
@@ -642,8 +691,8 @@
   "https://www.hmtwatches.in/product-1264-hmt-mens-tareeq-automatic-ss-white"
  ],
  "sitemapAt": 1798100349917,
- "cursor": 15,
- "budget": 7,
+ "cursor": 22,
+ "budget": 8,
  "strikes": 0,
  "pauseUntil": 0,
  "healthAt": 0
