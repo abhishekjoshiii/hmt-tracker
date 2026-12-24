@@ -1,0 +1,38 @@
+name: HMT stock tracker
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *' # every 15 min, off the busy top of the hour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hmt-tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tracker.mjs
+        env:
+          WATCH: ${{ vars.WATCH }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+      # ponytail: one commit per run keeps state and counts as repo activity.
+      # Move state to actions/cache or a gist if the commit history gets annoying.
+      - name: Save state
+        if: always()
+        run: |
+          [ -f state.json ] || exit 0
+          git config user.name "hmt-tracker"
+          git config user.email "hmt-tracker@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "state [skip ci]"
+          git push
