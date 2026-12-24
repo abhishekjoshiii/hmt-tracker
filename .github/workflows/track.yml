@@ -2,7 +2,7 @@ name: HMT stock tracker
 
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *' # every 15 min, off the busy top of the hour
+      - cron: '3,18,33,48 * * * *'
   workflow_dispatch:
 
 permissions:
