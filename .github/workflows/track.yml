@@ -36,3 +36,4 @@ jobs:
           git add state.json
           git diff --cached --quiet || git commit -m "state [skip ci]"
           git push
+
